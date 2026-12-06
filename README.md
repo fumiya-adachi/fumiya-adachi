@@ -8,50 +8,6 @@ I enjoy building full-stack applications and learning new technologies.
 
 ---
 
-## 🚀 Portfolio
-
-### Memorizar
-A flashcard app for language learning.  
-Users can create decks, manage flashcards, and review them efficiently using a learning mode that focuses on weak cards.
-
-Features
-
-- Deck creation
-- Flashcard management
-- Review mode
-- Weak card learning
-- Speech playback
-- AI-powered deck generation using OpenAI
-- Authentication
-
-Tech Stack
-
-Frontend
-- Next.js
-- TypeScript
-
-Backend
-- Next.js Server Actions
-- Auth.js
-
-Database
-- PostgreSQL
-- Prisma
-
-AI / API
-- OpenAI Responses API
-
-Infrastructure
-- Vercel
-
-🔗 Live Demo  
-https://memorizar-alpha.vercel.app
-
-📦 Repository  
-https://github.com/fumiya-adachi/memorizar
-
----
-
 ## 🧰 Tech Stack
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
@@ -66,5 +22,3 @@ https://github.com/fumiya-adachi/memorizar
 
 - Docker
 - AWS
-- Git
-- PostgreSQL
